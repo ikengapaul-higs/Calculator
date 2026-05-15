@@ -1,0 +1,43 @@
+let clear = document.querySelector('#clear');
+let del = document.querySelector('#del');
+let toMinus = document.querySelector('#toMinus');
+let divide = document.querySelector('#divide');
+let $7 = document.querySelector('#seven');
+let $8 = document.querySelector('#eight');
+let $9 = document.querySelector('#nine');
+let multiply = document.querySelector('#multiply');
+let $4 = document.querySelector('#four');
+let $5 = document.querySelector('#five');
+let $6 = document.querySelector('#six');
+let subtract = document.querySelector('#subtract');
+let $1 = document.querySelector('#one');
+let $2 = document.querySelector('#two');
+let $3 = document.querySelector('#three');
+let add = document.querySelector('#add');
+let $0 = document.querySelector('#zero');
+let point = document.querySelector('#point');
+let equalTo = document.querySelector('#equalTo');
+let input = document.querySelector('#input');
+
+clear.addEventListener('click', () => input.value = '');
+del.addEventListener('click', () => input.value = input.value.slice(0,-1));
+toMinus.addEventListener('click', () => input.value *= '-1');
+divide.addEventListener('click', () => input.value += '/');
+multiply.addEventListener('click', () => input.value += '*');
+subtract.addEventListener('click', () => input.value += '-');
+point.addEventListener('click', () => input.value += '.');
+add.addEventListener('click', () => input.value += '+');
+$1.addEventListener('click', () => input.value += '1');
+$2.addEventListener('click', () => input.value += '2');
+$3.addEventListener('click', () => input.value += '3');
+$4.addEventListener('click', () => input.value += '4');
+$5.addEventListener('click', () => input.value += '5');
+$6.addEventListener('click', () => input.value += '6');
+$7.addEventListener('click', () => input.value += '7');
+$8.addEventListener('click', () => input.value += '8');
+$9.addEventListener('click', () => input.value += '9');
+$0.addEventListener('click', () => input.value += '0');
+equalTo.addEventListener('click', solution);
+function solution() {
+    input.value = eval(input.value);
+}
